@@ -71,3 +71,16 @@ if ($user->preauth('ccornutt') == true) {
 }
 ?>
 ```
+
+### Working with Devices
+
+You can associate an already added device to a current user with the *associateDevice* method:
+
+```php
+<?php
+$user = new \DuoAuth\User();
+$phone = new \DuoAuth\Device\Phone();
+$user->findByUsername('ccornutt');
+$user->associateDevice($phone);
+?>
+```
