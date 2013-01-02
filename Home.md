@@ -11,7 +11,6 @@ In order to use the service, you'll need to sign up for an account. Once it's be
 
 [[User]]
 
-[[Devices]]
-
-    - [[Phone]]
-    - [[Token]]
+#### [[Devices]]
+[[Phone]]
+[[Token]]
