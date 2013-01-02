@@ -28,6 +28,8 @@ In order to set the access tokens (integration/secret keys, API hostname) for th
 }
 ```
 
+Without this file, you will no be able to connect to the Duo Security APIs. The tool reads this file internally and picks out the config settings based on what kind of [[Integration]] is specified for the object.
+
 ### Objects
 
 [[User]]
