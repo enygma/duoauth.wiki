@@ -7,6 +7,9 @@ A new *User* can be be made as an instance of the main *User* class:
 ```php
 <?php
 $user = new \DuoAuth\User();
+$user->username = 'test1';
+$user->realname = 'My User'
+$user->save();
 ?>
 ```
 
