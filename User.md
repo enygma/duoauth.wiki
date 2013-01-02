@@ -5,14 +5,42 @@ The **User** object is used to get information (mostly from the "Auth" integrati
 A new *User* can be be made as an instance of the main *User* class:
 
 ```php
+<?php
 $user = new \DuoAuth\User();
+?>
 ```
 
 By default, this user will have null values for it's properties. You'll need to fetch the user (by username) if you want to populate it with data. The two following lines do the same thing:
 
 ```php
+<?php
 $user->findByUsername('ccornutt');
 $user->find(array('username'=>'ccornutt');
+?>
 ```
 
 If the user is found, it populates the object with the data returned from the API.
+
+You can also use the *User* object to get all of the users on your account:
+
+```php
+<?php
+$userList = $user->findAll();
+?>
+```
+
+If you'd like to get the [[Phone]] records associated with the *User*, you can call the *getPhones* method:
+
+```php
+<?php
+$phones = $user->getPhones();
+?>
+```
+
+If the user has already been populated, it will return the phones already on the account. If not, you can use the first parameter to give a user ID (not username) to fetch for:
+
+```php
+<?php
+$phones = $user->getPhones('user-id-string');
+?>
+```
