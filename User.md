@@ -80,6 +80,7 @@ You can associate an already added device to a current user with the *associateD
 <?php
 $user = new \DuoAuth\User();
 $phone = new \DuoAuth\Device\Phone();
+$phone->findById('phone-internal-id');
 $user->findByUsername('ccornutt');
 $user->associateDevice($phone);
 ?>
