@@ -1,0 +1,1 @@
+The **User** object is used to get information (mostly from the "Auth" integration) about the users in your account.
