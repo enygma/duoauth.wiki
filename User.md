@@ -10,6 +10,8 @@ $user = new \DuoAuth\User();
 ?>
 ```
 
+### Fetching data about the user
+
 By default, this user will have null values for it's properties. You'll need to fetch the user (by username) if you want to populate it with data. The two following lines do the same thing:
 
 ```php
@@ -42,5 +44,30 @@ If the user has already been populated, it will return the phones already on the
 ```php
 <?php
 $phones = $user->getPhones('user-id-string');
+?>
+```
+
+### Validation on User
+
+One of the main features of the API is to be able to validate the codes that the user has inputted to ensure they're correct. To do this, you can call the *validateCode* method on an already fetched *User*:
+
+```php
+<?php
+$user = new \DuoAuth\User();
+$user->findByUsername('ccornutt');
+if ($user->validateCode($code) == true){
+    echo 'Validated!';
+}
+?>
+```
+
+If you want to check to see if a user is valid and can even authenticate against your service, you can call the *preauth* method:
+
+```php
+<?php
+$user = new \DuoAuth\User();
+if ($user->preauth('ccornutt') == true) {
+    echo 'Valid user! Now try to validate the code...';
+}
 ?>
 ```
