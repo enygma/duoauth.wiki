@@ -26,3 +26,14 @@ $user->findByUsername('ccornutt');
 $phone->associate($user, $phoneId);
 ?>
 ```
+
+Alternatively, you can use a *User* object to attach a device:
+
+```php
+<?php
+$user = new \DuoAuth\User();
+$phone = new \DuoAuth\Device\Phone();
+$user->findByUsername('ccornutt');
+$user->associateDevice($phone);
+?>
+```
