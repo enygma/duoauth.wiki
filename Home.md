@@ -32,7 +32,8 @@ Without this file, you will no be able to connect to the Duo Security APIs. The 
 
 ### Objects
 
-[[User]]
+#### Base
+  [[User]]
 
 #### [[Devices]]
   [[Phone]]
