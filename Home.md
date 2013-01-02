@@ -38,3 +38,8 @@ Without this file, you will no be able to connect to the Duo Security APIs. The 
   [[Phone]]
 
   [[Token]]
+
+#### [[Integration]]
+  [[Admin]]
+
+  [[Auth]]
