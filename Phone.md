@@ -13,7 +13,7 @@ A *Phone* type of [[Device]] represents a phone/smartphone device attached to th
 - sms_passcodes_sent
 - type (ex. "Mobile")
 
-** Methods:** 
+**Methods:** 
 
 You can use a *Phone* object to associate it with a user account:
 
@@ -60,5 +60,20 @@ And `delete` the *Phone*:
 $phone = new \DuoAuth\Devices\Phone();
 $phone->findById('existing-phone-id');
 $phone->delete();
+?>
+```
+
+You can also send two kinds of SMS messages to the *Phone* - activation and passcodes:
+
+```php
+<?php
+$phone = new \DuoAuth\Devices\Phone();
+$phone->findById('existing-phone-id');
+
+// resend SMS activation message
+$phone->smsActivation();
+
+// send passcodes to device
+$phone->smsPasscode();
 ?>
 ```
