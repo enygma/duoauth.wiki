@@ -1,4 +1,4 @@
-A *Phone* type of [[Device]] represents a phone/smartphone device attached to the account.
+A *Phone* type of [[Devices]] represents a phone/smartphone device attached to the account.
 
 **Properties:**
 
