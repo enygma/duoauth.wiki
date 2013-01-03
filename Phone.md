@@ -21,6 +21,7 @@ You can use a *Phone* object to associate it with a user account:
 <?php
 $phoneId = 'internal-phone-id';
 $phone = new \DuoAuth\Device\Phone();
+$phone->findById('phone-internal-id');
 $user = new \DuoAuth\User();
 $user->findByUsername('ccornutt');
 $phone->associate($user, $phoneId);
@@ -35,5 +36,29 @@ $user = new \DuoAuth\User();
 $phone = new \DuoAuth\Device\Phone();
 $user->findByUsername('ccornutt');
 $user->associateDevice($phone);
+?>
+```
+
+You can create and update a *Phone* with the `save` method:
+
+```php
+<?php
+$phone = new \DuoAuth\Devices\Phone();
+$phone->number = '2145551234';
+$phone->save();
+
+$phone->findById('existing-phone-id');
+$phone->number = '1234567890';
+$phone->save();
+?>
+```
+
+And `delete` the *Phone*:
+
+```php
+<?php
+$phone = new \DuoAuth\Devices\Phone();
+$phone->findById('existing-phone-id');
+$phone->delete();
 ?>
 ```
