@@ -44,3 +44,10 @@ Without this file, you will no be able to connect to the Duo Security APIs. The 
   [[Admin]]
 
   [[Auth]]
+
+#### [[Logs]]
+  [[Administration]]
+
+  [[Authentication]]
+
+  [[Telephony]]
