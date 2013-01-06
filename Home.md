@@ -11,7 +11,7 @@ With everything set up correctly (Duo Security integration made on their site an
 
 ```php
 <?php
-$user = \DuoAuth\User();
+$user = new \DuoAuth\User();
 if ($user->validateCode('username', $code)){
     echo "woot! They're valid!";
 }
