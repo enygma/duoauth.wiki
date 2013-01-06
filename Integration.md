@@ -7,3 +7,26 @@ The *Admin* integration allows you to work with the users that are a part of you
 #### [[Auth]]
 
 The primary purpose of the *Auth* API is to validate the codes that a user provides to complete the two-factor authorization process.
+
+#### Working with Integration information:
+
+```php
+<?php
+$int = new \DuoAuth\Integration();
+$fullList = $int->findAll();
+
+// or a single one
+$integration = $int->findById('your-integration-key');
+?>
+```
+
+And *saving* or *creating* the integration:
+
+```php
+<?php
+$int = new \DuoAuth\Integration();
+$int->type = 'verify';
+$int->name = 'My New Integration';
+$int->save();
+?>
+```
