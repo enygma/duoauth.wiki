@@ -88,3 +88,20 @@ $user->findByUsername('ccornutt');
 $user->associateDevice($phone);
 ?>
 ```
+
+### Sending messaging to the user
+
+There's a few different ways you can send messages to your users - either through a "push" to the client on their phones, via an SMS message or through an automated call.
+
+#### Making a Call
+
+The PIN will be automatically generated unless you specify it in the additional options. The default message is "Your valid PIN is <pin>" if not specified.
+
+```php
+<?php
+$user = new \DuoAuth\User();
+$user->sendCall('2145551234');
+// or with a custom message
+$user->sendCall('2145551234', 'Howdy, your new PIN is <pin> pardner');
+?>
+```
