@@ -105,3 +105,33 @@ $user->sendCall('2145551234');
 $user->sendCall('2145551234', 'Howdy, your new PIN is <pin> pardner');
 ?>
 ```
+
+#### Sending an SMS
+
+The PIN will be automatically generated unless you specify it in the additional options. The default message is "Your valid PIN is <pin>" if not specified.
+
+```php
+<?php
+$user = new \DuoAuth\User();
+$user->sendSMS('2145551234');
+// or with a custom message
+$user->sendSMS('2145551234', 'Howdy, your new PIN is <pin> pardner');
+?>
+```
+
+#### Sending a Push
+
+Sending a push requires the user to have the Duo Security app on their device. This is **not** for sending SMS messages to the user.
+
+```php
+<?php
+$user = new \DuoAuth\User();
+
+// you can either find the user first...
+$user->findByUsername('ccornutt');
+$user->sendPush();
+
+// or just specify the username
+$user->sendPush('ccornutt');
+?>
+```
