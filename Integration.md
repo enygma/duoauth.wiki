@@ -8,6 +8,14 @@ The *Admin* integration allows you to work with the users that are a part of you
 
 The primary purpose of the *Auth* API is to validate the codes that a user provides to complete the two-factor authorization process.
 
+#### [[Verify ]]
+
+The primary purpose of the *Verify* API is to send the user PINs/validation codes either defined with the request or automatically generated.
+
+#### [[Accounts]]
+
+The primary purpose of the *Account* API is to get information about the current account (including child accounts).
+
 #### Working with Integration information:
 
 ```php
