@@ -14,6 +14,7 @@ A *Phone* type of [[Devices]] represents a phone/smartphone device attached to t
 - type (ex. "Mobile")
 
 **Methods:** 
+
 As with *User* you can use the `find` and `findAll` to get device details:
 
 ```php
