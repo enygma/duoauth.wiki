@@ -14,6 +14,16 @@ A *Phone* type of [[Devices]] represents a phone/smartphone device attached to t
 - type (ex. "Mobile")
 
 **Methods:** 
+As with *User* you can use the `find` and `findAll` to get device details:
+
+```php
+<?php
+$phone = new \DuoAuth\Devices\Phone();
+$phones = $phone->findAll();
+// or just one
+$phoneDetail = $phone->find($phoneId);
+?>
+```
 
 You can use a *Phone* object to associate it with a user account:
 
