@@ -136,6 +136,8 @@ $user->sendPush('ccornutt');
 ?>
 ```
 
+### Adding Users to Account
+
 #### Enrolling a User
 
 The newer version of the Duo Security API allows for user enrollment directly. You can either specify a username or one will be made for you. The return value contains details about the created user:
@@ -146,6 +148,21 @@ $user = new \DuoAuth\User();
 $newUser = $user->enroll('ccornutt1');
 ?>
 ```
+
+#### Checking Enrollment Status
+
+When a user is enrolled, they're sent as pending until they finish the verification process. To check on this status, you can use:
+
+```
+<?php
+$user = new \DuoAuth\User();
+$status = $user->getEnrollStatus($userId, $activationCode);
+?>
+```
+
+**NOTE:** The `userId` and `activationCode` values above are pulled from the results of the `enroll` call. You can find the `userId` again with a `find()` call, but you must record the activation code.
+
+### Miscellaneous Functionality 
 
 #### Generating Bypass Codes
 
