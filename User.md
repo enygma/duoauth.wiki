@@ -135,3 +135,25 @@ $user->sendPush();
 $user->sendPush('ccornutt');
 ?>
 ```
+
+#### Enrolling a User
+
+The newer version of the Duo Security API allows for user enrollment directly. You can either specify a username or one will be made for you. The return value contains details about the created user:
+
+```
+<?php
+$user = new \DuoAuth\User();
+$newUser = $user->enroll('ccornutt1');
+?>
+```
+
+#### Generating Bypass Codes
+
+When you need to generate a set of bypass codes the user can use for validation when they can't get to their device, you can call this on the *User* object:
+
+```php
+<?php
+$user = new \DuoAuth\User();
+$user->generateBypassCodes('ccornutt');
+?>
+```
