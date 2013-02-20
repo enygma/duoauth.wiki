@@ -154,6 +154,6 @@ When you need to generate a set of bypass codes the user can use for validation 
 ```php
 <?php
 $user = new \DuoAuth\User();
-$user->generateBypassCodes('ccornutt');
+$codes = $user->generateBypassCodes('ccornutt');
 ?>
 ```
