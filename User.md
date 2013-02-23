@@ -86,6 +86,9 @@ $phone = new \DuoAuth\Device\Phone();
 $phone->findById('phone-internal-id');
 $user->findByUsername('ccornutt');
 $user->associateDevice($phone);
+
+// or you can unassociate it the same way
+$user->unassociateDevice($phone);
 ?>
 ```
 
