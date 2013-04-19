@@ -132,10 +132,7 @@ $user = new \DuoAuth\User();
 
 // you can either find the user first...
 $user->findByUsername('ccornutt');
-$user->sendPush();
-
-// or just specify the username
-$user->sendPush('ccornutt');
+$user->sendPush('phone-id-here');
 ?>
 ```
 
