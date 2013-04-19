@@ -38,3 +38,13 @@ $token->aes_key = 'b121e523488bf8b9d23064b121e52348';
 $token->save();
 ?>
 ```
+
+And `delete` the *Token*:
+
+```php
+<?php
+$token = new \DuoAuth\Devices\Token();
+$token->findById('existing-token-id');
+$token->delete();
+?>
+```
