@@ -45,7 +45,7 @@ Without this file, you will no be able to connect to the Duo Security APIs. The 
 
 As with any web service, there'll be things that go wrong. The `DuoAuth` class records these issues in its `Error` class. If you get a `false` or error returned from a method, you can call:
 
-```
+```php
 <?php
 $errors = \DuoAuth\Error::get();
 print_r($errors);
@@ -56,7 +56,7 @@ $error = \DuoAuth\Error::get($errorId);
 
 It can be used to set custom errors too:
 
-```
+```php
 <?php
 \DuoAuth\Error::set('this is my message', 'my-custom-key');
 ?>
