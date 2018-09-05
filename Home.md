@@ -12,7 +12,7 @@ With everything set up correctly (Duo Security integration made on their site an
 ```php
 <?php
 $user = new \DuoAuth\User();
-if ($user->validateCode('username', $code)){
+if ($user->validateCode($code, 'username')){
     echo "woot! They're valid!";
 }
 ?>
